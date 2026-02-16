@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FIRMA | Account</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="index.html" aria-label="FIRMA Home">
+        <span class="brand__mark" aria-hidden="true">F</span>
+        <span class="brand__name">FIRMA</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav__link" href="about.html">About us</a>
+        <a class="nav__link" href="vehicles.html">Vehicles</a>
+        <a class="nav__link" href="dealer-network.html">Locate Dealer</a>
+        <a class="nav__link is-active" href="account.html">Account</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="page-hero">
+      <div class="wrap page-hero__inner">
+        <h1 class="page-hero__title">Account Portal</h1>
+        <p class="page-hero__subtitle">Manage your profile and credentials.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="account card card--padded">
+          <div class="account__header">
+            <div class="badge">Hello, John Doe</div>
+            <div class="muted">johndoe@email.firma.com</div>
+          </div>
+
+          <form class="form" action="#" method="post">
+            <div class="form__group">
+              <label class="label" for="current">Current password</label>
+              <input class="input" id="current" name="current" type="password" placeholder="••••••••" />
+            </div>
+
+            <div class="form__group">
+              <label class="label" for="newpw">New password</label>
+              <input class="input" id="newpw" name="newpw" type="password" placeholder="••••••••" />
+            </div>
+
+            <div class="form__group">
+              <label class="label" for="confirm">Confirm new password</label>
+              <input class="input" id="confirm" name="confirm" type="password" placeholder="••••••••" />
+            </div>
+
+            <div class="form__actions">
+              <button class="btn btn--primary" type="submit">Update Password</button>
+              <button class="btn btn--danger" type="button">DELETE ACCOUNT</button>
+            </div>
+          </form>
+
+          <div class="account__brand mt-lg">
+            <div class="footer__wordmark footer__wordmark--small">FIRMA</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div class="footer__left">
+        <div class="footer__label">Section 3</div>
+      </div>
+
+      <div class="footer__center">
+        <div class="footer__wordmark">FIRMA</div>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="about.html">About us</a>
+        <a href="dealer-network.html">Locate Dealer</a>
+        <a href="vehicles.html">Vehicles</a>
+        <a href="account.html">Account</a>
+        <a href="about.html#contact">Contact Information</a>
+      </nav>
+
+      <div class="footer__bottom">
+        <small>2026 Firma all rights reserved</small>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

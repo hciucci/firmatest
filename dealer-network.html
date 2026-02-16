@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FIRMA | Dealer Network</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="index.html" aria-label="FIRMA Home">
+        <span class="brand__mark" aria-hidden="true">F</span>
+        <span class="brand__name">FIRMA</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav__link" href="about.html">About us</a>
+        <a class="nav__link" href="vehicles.html">Vehicles</a>
+        <a class="nav__link is-active" href="dealer-network.html">Locate Dealer</a>
+        <a class="nav__link" href="account.html">Account</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="page-hero">
+      <div class="wrap page-hero__inner">
+        <h1 class="page-hero__title">Dealer Network</h1>
+        <p class="page-hero__subtitle">Locate a dealership by city, zip code, or region.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="dealer-toolbar card card--padded">
+          <div class="dealer-toolbar__row">
+            <label class="label" for="location">Locate Dealership</label>
+            <div class="dealer-toolbar__controls">
+              <input class="input" id="location" type="text" placeholder="City / Zipcode / Country" />
+              <select class="select" aria-label="Region">
+                <option>Region</option>
+                <option>North America</option>
+                <option>Europe</option>
+                <option>Asia</option>
+                <option>Middle East</option>
+              </select>
+              <button class="btn btn--primary" type="button">Search</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="dealer-grid mt-lg">
+          <div class="card map card--padded">
+            <div class="map__header">
+              <div class="badge">Moscow, Russia*</div>
+            </div>
+
+            <div class="media media--map" role="img" aria-label="Map placeholder">
+              <span class="media__label">MAP PLACEHOLDER (drop pins later)</span>
+            </div>
+
+            <div class="callout mt-md">
+              <p>* Our Moscow dealership was the fourth created of our global network.</p>
+            </div>
+          </div>
+
+          <div class="card card--padded prose">
+            <h2 class="prose__h2">A network built for access</h2>
+            <p>
+              Our dealerships span across the world, offering best-in-class service and experience to those behind
+              the wheel. We consist of locations in North America, Europe, Asia, and many other parts of the world.
+            </p>
+
+            <div class="stack mt-lg">
+              <div class="info">
+                <div class="info__k">Suggested next step</div>
+                <div class="info__v">Choose a region, then refine by city or zipcode.</div>
+              </div>
+              <div class="info">
+                <div class="info__k">Support</div>
+                <div class="info__v">Need help? Visit <a href="about.html#contact">Contact Information</a>.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div class="footer__left">
+        <div class="footer__label">Section 4</div>
+      </div>
+
+      <div class="footer__center">
+        <div class="footer__wordmark">FIRMA</div>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="about.html">About us</a>
+        <a href="dealer-network.html">Locate Dealer</a>
+        <a href="vehicles.html">Vehicles</a>
+        <a href="account.html">Account</a>
+        <a href="about.html#contact">Contact Information</a>
+      </nav>
+
+      <div class="footer__bottom">
+        <small>2026 Firma all rights reserved</small>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
